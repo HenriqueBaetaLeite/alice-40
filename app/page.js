@@ -1,16 +1,194 @@
-import Header from "./components/Header";
-import EventInfo from "./components/EventInfo";
-import Actions from "./components/Actions";
-import Footer from "./components/Footer";
+import Image from "next/image";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#f8f1e7] flex items-center justify-center p-4">
-      <div className="max-w-3xl w-full bg-white/70 backdrop-blur-md rounded-2xl shadow-xl p-8 border border-[#e6d3b3]">
-        <Header />
-        <EventInfo />
-        <Actions />
-        <Footer />
+    <main className="min-h-screen bg-[#EDDDC9] flex justify-center py-4 px-2">
+
+      {/* Convite */}
+      <div
+        className="
+          relative
+          w-full
+          max-w-[850px]
+          aspect-2/3
+          min-h-[90vh]
+        "
+      >
+        {/* Moldura */}
+        <Image
+          src="/floral.png"
+          alt="Moldura Floral"
+          fill
+          priority
+          className="
+            object-contain
+            pointer-events-none
+            select-none
+          "
+        />
+
+        {/* Conteúdo */}
+        <div
+          className="
+            absolute
+            inset-0
+            z-10
+            flex
+            flex-col
+            items-center
+            justify-center
+            text-center
+            px-[12%]
+            py-[15%]
+          "
+        >
+          {/* Frase */}
+          <p
+            className="
+              font-cormorant
+              italic
+              text-[#7D5439]
+              text-sm
+              md:text-xl
+              leading-relaxed
+              max-w-lg
+            "
+          >
+            “O segredo, querida, é rodear-se de pessoas
+            que te façam sorrir o coração”
+          </p>
+
+          {/* Ornamento */}
+          <div className="my-5 flex items-center gap-3">
+            <span className="w-10 md:w-16 h-px bg-[#C1886E]" />
+            <span className="text-[#AD5953]">♥</span>
+            <span className="w-10 md:w-16 h-px bg-[#C1886E]" />
+          </div>
+
+          {/* Nome */}
+          <h1
+            className="
+              font-script
+              text-[#AD5953]
+              text-[4rem]
+              sm:text-[5rem]
+              md:text-[8rem]
+              leading-[0.8]
+            "
+          >
+            Alice
+          </h1>
+
+          {/* Idade */}
+          <h2
+            className="
+              font-cormorant
+              font-semibold
+              uppercase
+              tracking-[0.35em]
+              text-[#7D5439]
+              text-lg
+              md:text-3xl
+              mt-2
+            "
+          >
+            40 ANOS
+          </h2>
+
+          {/* Ornamento */}
+          <div className="my-5 flex items-center gap-3">
+            <span className="w-10 md:w-16 h-px bg-[#C1886E]" />
+            <span className="text-[#AD5953]">✿</span>
+            <span className="w-10 md:w-16 h-px bg-[#C1886E]" />
+          </div>
+
+          {/* Data */}
+          <div className="mt-2">
+            <p
+              className="
+                font-cormorant
+                text-[#AD5953]
+                tracking-[0.12em]
+                text-base
+                md:text-2xl
+              "
+            >
+              29 DE AGOSTO DE 2026
+            </p>
+
+            <p
+              className="
+                font-cormorant
+                text-[#7D5439]
+                text-base
+                md:text-xl
+                mt-1
+              "
+            >
+              ÀS 13H30
+            </p>
+          </div>
+
+          {/* Ornamento */}
+          <div className="my-5 flex items-center gap-3">
+            <span className="w-10 md:w-16 h-px bg-[#C1886E]" />
+            <span className="text-[#AD5953]">♥</span>
+            <span className="w-10 md:w-16 h-px bg-[#C1886E]" />
+          </div>
+
+          {/* Endereço */}
+          <div>
+            <p
+              className="
+                font-cormorant
+                text-[#7D5439]
+                text-lg
+                md:text-2xl
+              "
+            >
+              Rua Piauí, 1571
+            </p>
+
+            <p
+              className="
+                font-cormorant
+                text-[#7D5439]
+                tracking-[0.2em]
+                text-base
+                md:text-xl
+                mt-1
+              "
+            >
+              FUNCIONÁRIOS
+            </p>
+          </div>
+
+          {/* Assinatura */}
+          <div className="mt-8">
+            <p
+              className="
+                font-cormorant
+                text-[#7D5439]
+                text-sm
+                md:text-lg
+              "
+            >
+              Com carinho,
+            </p>
+
+            <p
+              className="
+                font-script
+                text-[#AD5953]
+                text-4xl
+                md:text-6xl
+                mt-2
+              "
+            >
+              Alice
+            </p>
+          </div>
+        </div>
       </div>
     </main>
   );

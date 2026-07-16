@@ -1,0 +1,33 @@
+Extraindo as cores predominantes da imagem, temos aproximadamente:
+
+Cor	Código HEX	Uso
+Creme envelhecido	#EDDDC9	Fundo
+Bege quente	#E4CFB4	Fundo e detalhes
+Rosa antigo	#D7A98B	Flores claras
+Rosa queimado	#AD5953	Nome "Alice"
+Terracota	#C1886E	Flores e detalhes
+Marrom médio	#9A7A52	Folhas secas
+Marrom escuro	#7D5439	Texto
+Marrom chocolate	#593722	Sombras e contornos
+
+Também aparecem alguns verdes bem suaves nas folhas:
+
+Verde oliva claro: #A3A07A
+Verde oliva médio: #7D7A58
+Verde musgo: #5E6346
+
+
+Fontes:
+Brittany Signature
+Cormorant Garamond
+Libre Baskerville
+Cinzel
+
+
+Eu faria usando:
+
+Nome: Brittany Signature
+Frases: Cormorant Garamond Italic
+40 ANOS: Cormorant Garamond Semibold
+Data/Local: Cormorant Garamond Regular
+Paleta: #EDDDC9, #AD5953, #C1886E, #9A7A52, #7D5439, #7D7A58
