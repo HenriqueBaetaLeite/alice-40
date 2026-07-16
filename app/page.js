@@ -11,7 +11,7 @@ export default function Home() {
           w-full
           max-w-[850px]
           aspect-2/3
-          min-h-[90vh]
+          min-h-[85vh]
         "
         >
           {/* Moldura */}
@@ -162,41 +162,14 @@ export default function Home() {
                 FUNCIONÁRIOS
               </p>
             </div>
-
-            {/* Assinatura */}
-            <div className="mt-8">
-              <p
-                className="
-                font-cormorant
-                text-[#7D5439]
-                text-sm
-                md:text-lg
-              "
-              >
-                Com carinho,
-              </p>
-
-              <p
-                className="
-                font-script
-                text-[#AD5953]
-                text-4xl
-                md:text-6xl
-                mt-2
-              "
-              >
-                Alice
-              </p>
-            </div>
           </div>
         </div>
-      </div>
 
-      {/* Ações */}
-      <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
-        {/* Presença */}
-        <div
-          className="
+        {/* Ações */}
+        <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          {/* Presença */}
+          <div
+            className="
       bg-white/40
       border border-[#C1886E]/40
       rounded-2xl
@@ -204,37 +177,37 @@ export default function Home() {
       text-center
       backdrop-blur-sm
     "
-        >
-          <h3
-            className="
+          >
+            <h3
+              className="
         font-cormorant
         text-xl
         font-semibold
         text-[#AD5953]
         mb-2
       "
-          >
-            Confirmar Presença
-          </h3>
+            >
+              Confirmar Presença
+            </h3>
 
-          <p
-            className="
+            <p
+              className="
         font-cormorant
         text-[#7D5439]
         text-sm
         mb-4
       "
-          >
-            Oba! Que bom que você vai!
-            <br />
-            Confirme nome e idade dos convidados.
-          </p>
+            >
+              Oba! Que bom que você vai!
+              <br />
+              Confirme nome e idade dos convidados.
+            </p>
 
-          <a
-            href="https://wa.me/553175115445?text=Oi%20Alice!%20Confirmo%20minha%20presen%C3%A7a%20no%20seu%20anivers%C3%A1rio!"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="
+            <a
+              href="https://wa.me/553175115445?text=Oi%20Alice!%20Confirmo%20minha%20presen%C3%A7a%20no%20seu%20anivers%C3%A1rio!"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="
         block
         w-full
         rounded-xl
@@ -244,14 +217,14 @@ export default function Home() {
         transition
         hover:opacity-90
       "
-          >
-            Confirmar presença
-          </a>
-        </div>
+            >
+              Confirmar presença
+            </a>
+          </div>
 
-        {/* Ausência */}
-        <div
-          className="
+          {/* Ausência */}
+          <div
+            className="
       bg-white/40
       border border-[#C1886E]/40
       rounded-2xl
@@ -259,37 +232,37 @@ export default function Home() {
       text-center
       backdrop-blur-sm
     "
-        >
-          <h3
-            className="
+          >
+            <h3
+              className="
         font-cormorant
         text-xl
         font-semibold
         text-[#7D5439]
         mb-2
       "
-          >
-            Confirmar Ausência
-          </h3>
+            >
+              Confirmar Ausência
+            </h3>
 
-          <p
-            className="
+            <p
+              className="
         font-cormorant
         text-[#7D5439]
         text-sm
         mb-4
       "
-          >
-            Não poderá ir?
-            <br />
-            Me avise por favor.
-          </p>
+            >
+              Não poderá ir?
+              <br />
+              Me avise por favor.
+            </p>
 
-          <a
-            href="https://wa.me/553175115445?text=Oi%20Alice!%20Infelizmente%20n%C3%A3o%20poderei%20comparecer."
-            target="_blank"
-            rel="noopener noreferrer"
-            className="
+            <a
+              href="https://wa.me/553175115445?text=Oi%20Alice!%20Infelizmente%20n%C3%A3o%20poderei%20comparecer."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="
         block
         w-full
         rounded-xl
@@ -299,9 +272,10 @@ export default function Home() {
         transition
         hover:opacity-90
       "
-          >
-            Informar ausência
-          </a>
+            >
+              Informar ausência
+            </a>
+          </div>
         </div>
       </div>
     </main>
