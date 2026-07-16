@@ -3,7 +3,6 @@ import Image from "next/image";
 export default function Home() {
   return (
     <main className="min-h-screen bg-[#EDDDC9] flex justify-center py-4 px-2">
-
       {/* Convite */}
       <div
         className="
@@ -48,14 +47,14 @@ export default function Home() {
               font-cormorant
               italic
               text-[#7D5439]
-              text-sm
+              text-[0.95rem]
               md:text-xl
               leading-relaxed
               max-w-lg
             "
           >
-            “O segredo, querida, é rodear-se de pessoas
-            que te façam sorrir o coração”
+            “O segredo, querida, é rodear-se <br /> de pessoas que te façam
+            sorrir o coração”
           </p>
 
           {/* Ornamento */}
