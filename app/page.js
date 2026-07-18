@@ -12,7 +12,7 @@ export default function Home() {
           w-full
           max-w-[850px]
           aspect-2/3
-          min-h-[85vh]
+          min-h-[70vh]
         "
         >
           {/* Moldura */}
