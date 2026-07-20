@@ -36,8 +36,6 @@ export default function Actions() {
       "
         >
           Oba! Que bom que você vai!
-          <br />
-          Confirme nome e idade dos convidados.
         </p>
 
         <a
